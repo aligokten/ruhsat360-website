@@ -120,7 +120,9 @@
           (pl.audience ? '<p class="price-audience">' + esc(pl.audience) + "</p>" : "") +
           (pl.desc ? '<p class="price-desc">' + esc(pl.desc) + "</p>" : "") +
           "<ul>" + feats + "</ul>" +
-          '<a href="#iletisim" class="' + btnClass + '">' + esc(pl.cta || "Hemen Başla") + "</a>" +
+          '<a href="' + esc(pl.href || "#iletisim") + '" class="' + btnClass + '"' +
+            (pl.href && /^https?:/.test(pl.href) ? ' target="_blank" rel="noopener"' : "") + ">" +
+            esc(pl.cta || "Hemen Başla") + "</a>" +
           "</article>";
       }).join("");
     }

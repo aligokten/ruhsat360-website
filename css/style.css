@@ -553,7 +553,7 @@ img { max-width: 100%; height: auto; display: block; }
 .step p { color: var(--muted); font-size: 14.5px; }
 
 /* ---------- Fiyatlandırma ---------- */
-.pricing-grid { grid-template-columns: repeat(3, 1fr); align-items: stretch; }
+.pricing-grid { grid-template-columns: repeat(2, minmax(0, 380px)); justify-content: center; align-items: stretch; }
 .price-card {
   position: relative;
   display: flex;
@@ -1322,3 +1322,9 @@ body.modal-open {
 .legal-table table { width: 100%; border-collapse: collapse; font-size: 14px; }
 .legal-table th, .legal-table td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid rgba(255,255,255,0.08); color: var(--muted); }
 .legal-table th { color: var(--text); font-weight: 700; }
+
+/* Satın alma uygulama üzerinden (App Store) */
+.app-store-cta { max-width: 760px; margin: 28px auto 0; padding: 22px 24px; border-radius: 20px;
+  border: 1px solid rgba(255,109,41,0.25); background: rgba(255,109,41,0.08); text-align: center; }
+.app-store-cta p { color: var(--muted); margin: 0 0 14px; line-height: 1.6; }
+.app-store-cta p strong { color: var(--text); }

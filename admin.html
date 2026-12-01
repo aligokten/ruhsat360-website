@@ -187,6 +187,7 @@
         '<div><label>Fiyat (ör. 9.999₺)</label><input type="text" class="f-price"></div></div>' +
         '<div class="row2"><div><label>Periyot (ör. /yıl)</label><input type="text" class="f-per"></div>' +
         '<div><label>Buton yazısı</label><input type="text" class="f-cta"></div></div>' +
+        '<label>Buton bağlantısı (boşsa iletişim formu; ör. App Store adresi)</label><input type="text" class="f-href">' +
         '<label>Hedef kitle</label><input type="text" class="f-audience">' +
         '<label>Açıklama</label><input type="text" class="f-desc">' +
         '<label>Özellikler (her satıra bir madde)</label><textarea class="f-features"></textarea>' +
@@ -196,6 +197,7 @@
       el.querySelector(".f-price").value = p.price || "";
       el.querySelector(".f-per").value = p.per || "";
       el.querySelector(".f-cta").value = p.cta || "";
+      el.querySelector(".f-href").value = p.href || "";
       el.querySelector(".f-audience").value = p.audience || "";
       el.querySelector(".f-desc").value = p.desc || "";
       el.querySelector(".f-features").value = (p.features || []).join("\n");
@@ -265,6 +267,7 @@
           desc: el.querySelector(".f-desc").value.trim(),
           features: el.querySelector(".f-features").value.split("\n").map(function (s) { return s.trim(); }).filter(Boolean),
           cta: el.querySelector(".f-cta").value.trim(),
+          href: el.querySelector(".f-href").value.trim(),
           popular: el.querySelector(".f-popular").checked
         };
       });
