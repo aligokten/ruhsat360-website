@@ -4,44 +4,36 @@
     "note": "İstediğiniz zaman iptal edebilirsiniz; erişiminiz dönem sonuna kadar devam eder.",
     "plans": [
       {
-        "name": "Başlangıç",
-        "price": "9.999₺",
-        "per": "/yıl",
-        "audience": "Küçük mimarlık ofisleri için",
+        "name": "Aylık",
+        "price": "399,99₺",
+        "per": "/ay",
+        "audience": "10 çalışana kadar",
         "desc": "Ruhsat, evrak ve proje takibini tek panelde yönetin.",
         "features": [
-          "3 kullanıcı",
-          "10 aktif proje"
+          "10 Çalışan",
+          "MacOS",
+          "iOS",
+          "ipadOS",
+          "Windows"
         ],
         "cta": "Hemen Başla",
         "popular": false
       },
       {
-        "name": "Ofis Pro",
-        "price": "19.999₺",
+        "name": "Yıllık",
+        "price": "3999,99₺",
         "per": "/yıl",
-        "audience": "Büyüyen ofisler için",
+        "audience": "10 çalışana kadar",
         "desc": "Ekip koordinasyonu, görev takibi ve proje süreçlerini daha güçlü yönetin.",
         "features": [
-          "10 kullanıcı",
-          "50 aktif proje"
+          "10 Çalışan",
+          "MacOS",
+          "iOS",
+          "ipadOS",
+          "Windows"
         ],
         "cta": "Hemen Başla",
         "popular": true
-      },
-      {
-        "name": "Kurumsal",
-        "price": "34.999₺",
-        "per": "/yıl",
-        "audience": "Proje müşavirlik firmaları için",
-        "desc": "Özel uyarlama, geniş ekip yönetimi ve kurumsal ölçekli operasyon kontrolü.",
-        "features": [
-          "Sınırsız kullanıcı",
-          "Sınırsız proje",
-          "Müşteriye özel ilave eklentiler"
-        ],
-        "cta": "Bize Ulaşın",
-        "popular": false
       }
     ]
   },
