@@ -1,7 +1,7 @@
 {
   "pricing": {
-    "subtitle": "Tüm planlar yıllık faturalandırılır. İhtiyacınıza göre istediğiniz zaman yükseltebilirsiniz.",
-    "note": "İstediğiniz zaman iptal edebilirsiniz; erişiminiz dönem sonuna kadar devam eder.",
+    "subtitle": "Tek paket, tüm özellikler. 7 gün ücretsiz deneyin; abonelik iPhone, iPad ya da Mac'teki Ruhsat360 uygulamasından App Store ile satın alınır.",
+    "note": "Ödeme Apple tarafından güvenle alınır. Abonelik her dönem sonunda otomatik yenilenir; App Store hesabınızdan istediğiniz zaman iptal edebilirsiniz, erişiminiz dönem sonuna kadar sürer. Abonelik ofis yöneticisi tarafından alınır ve web paneli dahil tüm ofisi kapsar.",
     "plans": [
       {
         "name": "Aylık",
@@ -16,12 +16,13 @@
           "ipadOS",
           "Web Uygulaması"
         ],
-        "cta": "Hemen Başla",
+        "cta": "7 Gün Ücretsiz Dene",
+        "href": "https://apps.apple.com/tr/app/ruhsat360/id6840727449",
         "popular": false
       },
       {
         "name": "Yıllık",
-        "price": "3999,99₺",
+        "price": "3.999,99₺",
         "per": "/yıl",
         "audience": "10 çalışana kadar",
         "desc": "Ekip koordinasyonu, görev takibi ve proje süreçlerini daha güçlü yönetin.",
@@ -32,7 +33,8 @@
           "ipadOS",
           "Web Uygulaması"
         ],
-        "cta": "Hemen Başla",
+        "cta": "7 Gün Ücretsiz Dene",
+        "href": "https://apps.apple.com/tr/app/ruhsat360/id6840727449",
         "popular": true
       }
     ]
@@ -76,6 +78,14 @@
   },
   "faq": [
     {
+      "q": "Paketi nasıl satın alırım?",
+      "a": "Ruhsat360 uygulamasını App Store'dan indirin, Apple, Google ya da e-posta ile hesap açıp ofisinizi oluşturun; 7 gün ücretsiz kullanın. Devam etmek için uygulamada Hesap › Abonelik'ten aylık ya da yıllık paketi seçin. Ödeme App Store üzerinden alınır; kart bilgileriniz bizimle paylaşılmaz."
+    },
+    {
+      "q": "Deneme bitince ne olur?",
+      "a": "7 günlük deneme kendiliğinden ücretli aboneliğe dönüşmez. Deneme bitince verileriniz korunur; ofis yöneticisi abone olduğunda ofisiniz kaldığı yerden devam eder."
+    },
+    {
       "q": "Verilerimiz ne kadar güvende?",
       "a": "Verileriniz Google Firebase/Firestore altyapısında saklanır; yalnızca ofis üyeleriniz kendi hesaplarıyla erişebilir. Erişim kuralları, ofis dışından hiç kimsenin verilerinize ulaşamayacağı şekilde yapılandırılmıştır."
     },
@@ -85,15 +95,15 @@
     },
     {
       "q": "Ekibime kaç kişi ekleyebilirim?",
-      "a": "Plana göre değişir; Başlangıç planında 3, Ofis Pro planında 10 kullanıcıya kadar ekip ekleyebilirsiniz. Kurumsal planda sınır yoktur."
+      "a": "Abonelik tüm ofisi kapsar; ofis yöneticisi 10 kullanıcıya kadar ekip arkadaşını davet edebilir. Daha büyük ekipler için info@ruhsat360.com adresine yazın."
     },
     {
       "q": "İstediğim zaman iptal edebilir miyim?",
-      "a": "Evet, aboneliğinizi istediğiniz zaman iptal edebilirsiniz; mevcut fatura döneminin sonuna kadar erişiminiz devam eder."
+      "a": "Evet. Abonelik App Store üzerinden yönetilir; iPhone, iPad ya da Mac'inizde Ayarlar › Apple Hesabı › Abonelikler bölümünden ya da uygulamada Hesap › Abonelik › Aboneliği Yönet ile iptal edebilirsiniz. Erişiminiz ödediğiniz dönemin sonuna kadar devam eder."
     },
     {
       "q": "Masaüstü uygulaması var mı?",
-      "a": "Evet, Windows için kurulum dosyası mevcuttur; masaüstü uygulaması aynı canlı sistemi kullanır, internet bağlantısı gerektirir. Masaüstü uygulaması için panel üzerinde Ruhsat360 ekibine talep iletebilirsiniz."
+      "a": "Evet. Ruhsat360'ın iPhone, iPad ve Mac uygulaması App Store'da; web paneli de tüm tarayıcılarda çalışır. Hepsi aynı canlı sistemi kullanır. Windows için kurulum dosyası talep üzerine sağlanır."
     }
   ]
 }
