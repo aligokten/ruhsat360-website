@@ -5,15 +5,16 @@
     "plans": [
       {
         "name": "Aylık",
-        "price": "399₺",
+        "price": "399,99₺",
         "per": "/ay",
-        "audience": "Esnek başlangıç için",
-        "desc": "Ruhsat, evrak ve proje takibini ekibinizle tek yerden yönetin.",
+        "audience": "10 çalışana kadar",
+        "desc": "Ruhsat, evrak ve proje takibini tek panelde yönetin.",
         "features": [
-          "Tüm ofis tek abonelikle: 10 kullanıcıya kadar",
-          "Sınırsız proje, kişi ve evrak",
-          "iPhone, iPad, Mac ve web paneli",
-          "Ekip, izin, şablon, sohbet ve hesaplayıcılar"
+          "10 Çalışan",
+          "MacOS",
+          "iOS",
+          "ipadOS",
+          "Windows"
         ],
         "cta": "7 Gün Ücretsiz Dene",
         "href": "https://apps.apple.com/tr/app/ruhsat360/id6840727449",
@@ -21,15 +22,16 @@
       },
       {
         "name": "Yıllık",
-        "price": "3.999₺",
+        "price": "3.999,99₺",
         "per": "/yıl",
-        "audience": "2 aydan fazlası bizden",
-        "desc": "Aylık pakete göre yılda yaklaşık %16 tasarruf.",
+        "audience": "10 çalışana kadar",
+        "desc": "Ekip koordinasyonu, görev takibi ve proje süreçlerini daha güçlü yönetin.",
         "features": [
-          "Tüm ofis tek abonelikle: 10 kullanıcıya kadar",
-          "Sınırsız proje, kişi ve evrak",
-          "iPhone, iPad, Mac ve web paneli",
-          "Ekip, izin, şablon, sohbet ve hesaplayıcılar"
+          "10 Çalışan",
+          "MacOS",
+          "iOS",
+          "ipadOS",
+          "Windows"
         ],
         "cta": "7 Gün Ücretsiz Dene",
         "href": "https://apps.apple.com/tr/app/ruhsat360/id6840727449",
